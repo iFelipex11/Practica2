@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Tarea1.API/Tarea1.API.csproj" />
+  <Project Path="Tarea1.Shared/Tarea1.Shared.csproj" />
+</Solution>
