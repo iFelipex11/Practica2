@@ -13,12 +13,12 @@ namespace Tarea1.Shared.Entities
 
         [Display(Name = "Comentario")]
         [MaxLength(300, ErrorMessage = "El campo {0} no puede tener más de {1} caracteres.")]
-        public string Comentario { get; set; } = string.Empty;
+        public string? Comentario { get; set; }
 
         [Display(Name = "Tipo de evaluador")]
         [Required(ErrorMessage = "El campo {0} es obligatorio.")]
         [MaxLength(50, ErrorMessage = "El campo {0} no puede tener más de {1} caracteres.")]
-        public string TipoEvaluador { get; set; } = string.Empty;
+        public string? TipoEvaluador { get; set; }
 
         public int ProyectoId { get; set; }
 

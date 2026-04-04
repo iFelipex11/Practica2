@@ -11,17 +11,17 @@ namespace Tarea1.Shared.Entities
         [Display(Name = "Nombre")]
         [Required(ErrorMessage = "El campo {0} es obligatorio.")]
         [MaxLength(100, ErrorMessage = "El campo {0} no puede tener más de {1} caracteres.")]
-        public string Nombre { get; set; } = string.Empty;
+        public string? Nombre { get; set; }
 
         [Display(Name = "Categoría")]
         [Required(ErrorMessage = "El campo {0} es obligatorio.")]
         [MaxLength(50, ErrorMessage = "El campo {0} no puede tener más de {1} caracteres.")]
-        public string Categoria { get; set; } = string.Empty;
+        public string? Categoria { get; set; }
 
         [Display(Name = "Ubicación geográfica")]
         [Required(ErrorMessage = "El campo {0} es obligatorio.")]
         [MaxLength(150, ErrorMessage = "El campo {0} no puede tener más de {1} caracteres.")]
-        public string UbicacionGeografica { get; set; } = string.Empty;
+        public string? UbicacionGeografica { get; set; }
 
         [Display(Name = "Duración estimada en días")]
         [Required(ErrorMessage = "El campo {0} es obligatorio.")]
@@ -34,15 +34,15 @@ namespace Tarea1.Shared.Entities
 
         [Display(Name = "Habilidades requeridas")]
         [MaxLength(200, ErrorMessage = "El campo {0} no puede tener más de {1} caracteres.")]
-        public string HabilidadesRequeridas { get; set; } = string.Empty;
+        public string? HabilidadesRequeridas { get; set; }
 
         [Display(Name = "Disponibilidad mínima")]
         [MaxLength(100, ErrorMessage = "El campo {0} no puede tener más de {1} caracteres.")]
-        public string DisponibilidadMinima { get; set; } = string.Empty;
+        public string? DisponibilidadMinima { get; set; }
 
         [Display(Name = "Responsable del proyecto")]
         [MaxLength(100, ErrorMessage = "El campo {0} no puede tener más de {1} caracteres.")]
-        public string ResponsableProyecto { get; set; } = string.Empty;
+        public string? ResponsableProyecto { get; set; }
 
         public int OrganizadorId { get; set; }
 
