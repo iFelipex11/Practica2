@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel.DataAnnotations;
-using System.Text;
+﻿using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
 namespace Tarea1.Shared.Entities
@@ -13,12 +10,12 @@ namespace Tarea1.Shared.Entities
         public int VoluntarioId { get; set; }
 
         [JsonIgnore]
-        public Voluntario Voluntario { get; set; }
+        public Voluntario? Voluntario { get; set; }
 
         public int ProyectoId { get; set; }
 
         [JsonIgnore]
-        public Proyecto Proyecto { get; set; }
+        public Proyecto? Proyecto { get; set; }
 
         [Display(Name = "Horas realizadas")]
         [Range(0, 100000, ErrorMessage = "El campo {0} no puede ser negativo.")]
@@ -26,6 +23,6 @@ namespace Tarea1.Shared.Entities
 
         [Display(Name = "Actividades realizadas")]
         [MaxLength(250, ErrorMessage = "El campo {0} no puede tener más de {1} caracteres.")]
-        public string ActividadesRealizadas { get; set; }
+        public string ActividadesRealizadas { get; set; } = string.Empty;
     }
 }
